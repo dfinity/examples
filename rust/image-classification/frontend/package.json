@@ -12,6 +12,6 @@
   },
   "devDependencies": {
     "@icp-sdk/bindgen": "~0.4.1",
-    "vite": "8.1.3"
+    "vite": "8.1.7"
   }
 }
